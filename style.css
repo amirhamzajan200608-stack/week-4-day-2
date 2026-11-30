@@ -146,7 +146,6 @@
 .div10{
     width: 100%;
     height: 500px;
-    background-color: #F5F7F8;
     justify-content: center;
     text-align: center;
     padding-top: 30px;
@@ -238,6 +237,84 @@
         flex-direction: column;
         justify-content: center;
         margin-left: 50px;
+    }
+    
+}
+.div18 div{
+    margin-top: 30px;
+    font-size: 15px;
+}
+.div18{
+    width: 100%;
+    height: 500px;
+    background-color: #F5F7F8;
+    text-align: center;
+    align-content: center;
+}
+.div19 h1{
+    font-size: 20px;
+}
+
+.div19 span{
+    margin-left: 100px;
+}
+.div19 div{
+    width: 400px;
+    height: 3px;
+    background-color: grey;
+    margin-left: 450px;
+}
+.div20 h1{
+    font-size: 20px;
+}
+.div20 span{
+    margin-left: 100px;
+}
+.div20 div{
+    width: 400px;
+    height: 3px;
+    background-color: grey;
+    margin-left: 450px;
+}
+.div21 h1{
+    font-size: 15px;
+}
+.div21 span{
+    margin-left: 100px;
+}
+.div21 div{
+    width: 400px;
+    height: 3px;
+    background-color: grey;
+    margin-left: 450px;
+}
+.div22 h1{
+    font-size: 20px;
+}
+.div22 span{
+    margin-left: 100px;
+}
+.div22 div{
+    width: 400px;
+    height: 3px;
+    background-color: grey;
+    margin-left: 450px;
+}
+.div23 h1{
+    font-size: 15px;
+}
+.div23 span{
+    margin-left: 50px;
+}
+.div23 div{
+    width: 400px;
+    height: 3px;
+    background-color: grey;
+    margin-left: 450px;
+}
+@media (max-width:500px) {
+    .div18{
+        margin-top: 700px;
     }
     
 }
